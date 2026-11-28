@@ -1,0 +1,10 @@
+git config --global alias.st status
+git config --global alias.one "log --oneline"
+git config --global alias.onegr "log --oneline --graph --all"
+git config --global alias.br "branch"
+git config --global alias.sw "switch"
+git config --global alias.ci "commit"
+
+git config --global --unset alias.one
+git config --global --unset alias.onegr
+
