@@ -1,0 +1,14 @@
+#windows
+thumbs.db
+105.txt
+.env
+dist
+build
+#排除
+*.egg
+*.egg-info
+*.class
+#不排除
+!.gitignore
+!App.class
+!102.class
